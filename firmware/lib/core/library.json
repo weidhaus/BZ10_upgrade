@@ -1,0 +1,5 @@
+{
+  "name": "bz10-core",
+  "version": "0.1.0",
+  "description": "Hardware-independent logic for the BZ10 add-on monitor (unit-tested on the host)."
+}
