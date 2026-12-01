@@ -25,7 +25,12 @@ jobs:
         run: pip install platformio==6.2.0
       - name: Unit tests (host)
         run: pio test -e native
-      - name: Build firmware
+      - name: Build firmware with Wi-Fi page (placeholder secrets)
+        run: |
+          cp include/secrets.example.h include/secrets.h
+          pio run -e azdelivery_devkitc
+          rm include/secrets.h
+      - name: Build firmware (release, no Wi-Fi)
         run: pio run -e azdelivery_devkitc
       - uses: actions/upload-artifact@v4
         with:
