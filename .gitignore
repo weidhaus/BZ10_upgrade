@@ -1,36 +1,15 @@
-Debug/
-Release/
-.settings/
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
 
-# Prerequisites
-*.d
+# Never commit Wi-Fi credentials: this repository is public.
+firmware/include/secrets.h
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Editors / OS
+.DS_Store
+*.swp
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
+# Legacy Sloeber/Eclipse build output
+legacy/Debug/
+legacy/Release/
+legacy/.settings/
