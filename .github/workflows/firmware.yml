@@ -22,7 +22,7 @@ jobs:
           path: ~/.platformio
           key: pio-${{ runner.os }}-${{ hashFiles('firmware/platformio.ini') }}
       - name: Install PlatformIO
-        run: pip install platformio==6.1.18
+        run: pip install platformio==6.2.0
       - name: Unit tests (host)
         run: pio test -e native
       - name: Build firmware
